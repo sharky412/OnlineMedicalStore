@@ -4,7 +4,7 @@
   "private": true,
   "dependencies": {
     "@reduxjs/toolkit": "^2.2.5",
-    "axios": "^1.7.2",
+    "axios": "^1.22.0",
     "bootstrap": "^5.3.3",
     "bootstrap-icons": "^1.11.3",
     "levenary": "^1.1.1",
